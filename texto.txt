@@ -1,0 +1,10 @@
+extension para las imagenes vscode
+
+Image preview (para observar iconos)
+Tailwind CSS intelliSense 
+
+Pilares fundamentales
+
+html (estructura)
+css (estilos)
+js (interactividad)
